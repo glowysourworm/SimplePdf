@@ -5,7 +5,13 @@
     <TargetFramework>net10.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
     <UseWPF>true</UseWPF>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SimpleWpf" Version="0.0.1" />
+    <PackageReference Include="Syncfusion.PdfViewer.WPF" Version="32.1.22" />
+  </ItemGroup>
 
 </Project>
